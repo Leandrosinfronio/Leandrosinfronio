@@ -25,7 +25,13 @@
 
 ---
 
-<img align="right" width="380" src="https://github-readme-stats.vercel.app/api?username=Leandrosinfronio&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00f5ff&icon_color=6366f1&text_color=e2e8f0&count_private=true"/>
+### Automação e IA com Python
+
+Desenvolvo automações, integrações de APIs e agentes de IA com **Python**, com foco em reduzir tarefas manuais e conectar sistemas.
+
+**Formação:** Tecnólogo em Análise e Desenvolvimento de Sistemas · MBA em Cibersegurança e Gestão de Riscos · Pós-graduação em Machine Learning e IA.
+
+**Certificações Oracle:** OCI Architect Associate · Agentic AI.
 
 ### `> whoami`
 
@@ -39,8 +45,6 @@ class LeandroSinfronio:
     contato   = "wa.me/5561995611408"
     site      = "www.lstechia.com.br"
 ```
-
-<br clear="right"/>
 
 ---
 
@@ -110,8 +114,10 @@ class LeandroSinfronio:
 
 <div align="center">
 
+<img width="49%" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=Leandrosinfronio&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00f5ff&icon_color=6366f1&text_color=e2e8f0&count_private=true"/>
+
 <img width="49%" src="https://streak-stats.demolab.com?user=Leandrosinfronio&theme=tokyonight&hide_border=true&background=020617&stroke=00f5ff&ring=6366f1&fire=a855f7&currStreakLabel=00f5ff&sideLabels=e2e8f0&dates=64748b"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leandrosinfronio&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00f5ff&text_color=e2e8f0&langs_count=6"/>
+<img width="49%" alt="Linguagens nos repositórios públicos" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leandrosinfronio&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00f5ff&text_color=e2e8f0&langs_count=6&custom_title=Linguagens%20nos%20reposit%C3%B3rios%20p%C3%BAblicos"/>
 
 </div>
 
