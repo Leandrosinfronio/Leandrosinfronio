@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,30:0ea5e9,60:6366f1,100:a855f7&height=220&section=header&text=LEANDRO%20SINFRONIO&fontSize=44&fontColor=00f5ff&fontAlignY=40&desc=%3E_%20IA%20%7C%20Sistemas%20%7C%20Automacao%20%7C%20VPN&descSize=16&descAlignY=62&descColor=a855f7&animation=twinkling&stroke=00f5ff&strokeWidth=1" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,30:0ea5e9,60:6366f1,100:a855f7&height=220&section=header&text=LEANDRO%20SINFRONIO&fontSize=44&fontColor=00f5ff&fontAlignY=40&desc=%3E_%20IA%20%7C%20Sistemas%20%7C%20Automacao&descSize=16&descAlignY=62&descColor=a855f7&animation=twinkling&stroke=00f5ff&strokeWidth=1" width="100%"/>
 
 <div align="center">
 
@@ -16,7 +16,6 @@
 <br/>
 
 [![Website](https://img.shields.io/badge/◈_www.lstechia.com.br-020617?style=for-the-badge&logo=google-chrome&logoColor=00f5ff&labelColor=020617)](https://www.lstechia.com.br)
-[![VPN](https://img.shields.io/badge/◈_LS_TECHIA_VPN-020617?style=for-the-badge&logo=shield&logoColor=6366f1&labelColor=020617)](https://vpn.lstechia.com.br)
 [![WhatsApp](https://img.shields.io/badge/(61)_99561--1408-020617?style=for-the-badge&logo=whatsapp&logoColor=22c55e&labelColor=020617)](https://wa.me/5561995611408)
 
 ![Visitors](https://komarev.com/ghpvc/?username=Leandrosinfronio&color=00f5ff&style=for-the-badge&label=VISITAS)
@@ -39,7 +38,7 @@ Desenvolvo automações, integrações de APIs e agentes de IA com **Python**, c
 class LeandroSinfronio:
     empresa   = "LS TECHIA"
     funcao    = "Fundador & Tech Lead"
-    foco      = ["IA", "Sistemas", "Automacao", "VPN", "Cloud"]
+    foco      = ["IA", "Sistemas", "Automacao", "Cloud"]
     cloud     = ["AWS", "Google Cloud"]
     anos_exp  = 15
     contato   = "wa.me/5561995611408"
@@ -52,7 +51,6 @@ class LeandroSinfronio:
 
 | `projeto` | `descricao` | `stack` | `status` |
 |-----------|-------------|---------|----------|
-| [LS-TECHIA-VPN](https://github.com/Leandrosinfronio/ls-techia-vpn) | App VPN Android multi-protocolo | Flutter · Kotlin · Go | ![](https://img.shields.io/badge/ONLINE-00f5ff?style=flat-square) |
 | [LSTECHIA-SITE](https://github.com/Leandrosinfronio/lstechia-site) | Site oficial LS TECHIA | HTML · Tailwind CSS | ![](https://img.shields.io/badge/ONLINE-00f5ff?style=flat-square) |
 
 ---
